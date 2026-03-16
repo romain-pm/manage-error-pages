@@ -1,0 +1,27 @@
+{
+  "label": "NEWW - Error pages",
+  "title": "NEW -Manage error pages",
+  "action": {
+    "edit": "Edit",
+    "setup": "Set up"
+  },
+  "table": {
+    "code": "HTTP code",
+    "description": "Description",
+    "page": "Custom page"
+  },
+  "errorCode": {
+    "400": "Bad Request",
+    "401": "Unauthorized",
+    "403": "Forbidden",
+    "404": "Not Found",
+    "500": "Internal Server Error"
+  },
+  "status": {
+    "notConfigured": "—",
+    "loading": "Loading…",
+    "empty": "No error pages configured yet.",
+    "emptyHint": "Click \"Set up\" to configure custom error pages for this site.",
+    "error": "Could not load error page configuration."
+  }
+}

@@ -1,0 +1,16 @@
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<nt = 'http://www.jcp.org/jcr/nt/1.0'>
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+
+/**
+ * Configuration node for custom error pages on a site.
+ * Stored at /sites/<siteKey>/error-pages.
+ * Each property is a weakreference pointing to a jnt:page node.
+ */
+[jnt:errorPages] > nt:base
+ - page400 (weakreference, picker[type='page']) indexed=no
+ - page401 (weakreference, picker[type='page']) indexed=no
+ - page403 (weakreference, picker[type='page']) indexed=no
+ - page404 (weakreference, picker[type='page']) indexed=no
+ - page500 (weakreference, picker[type='page']) indexed=no

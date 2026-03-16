@@ -1,0 +1,27 @@
+{
+  "label": "Pages d'erreur",
+  "title": "Gérer les pages d'erreur",
+  "action": {
+    "edit": "Modifier",
+    "setup": "Configurer"
+  },
+  "table": {
+    "code": "Code HTTP",
+    "description": "Description",
+    "page": "Page personnalisée"
+  },
+  "errorCode": {
+    "400": "Mauvaise requête",
+    "401": "Non autorisé",
+    "403": "Interdit",
+    "404": "Page introuvable",
+    "500": "Erreur interne du serveur"
+  },
+  "status": {
+    "notConfigured": "—",
+    "loading": "Chargement…",
+    "empty": "Aucune page d'erreur configurée.",
+    "emptyHint": "Cliquez sur « Configurer » pour définir des pages d'erreur personnalisées.",
+    "error": "Impossible de charger les paramètres des pages d'erreur."
+  }
+}
